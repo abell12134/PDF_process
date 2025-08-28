@@ -1,0 +1,6 @@
+# requirements.txt
+pymupdf
+pillow
+paddleocr
+rapidocr-onnxruntime
+numpy
