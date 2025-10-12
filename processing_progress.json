@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-10-11T16:55:34.403823",
+  "stats": {
+    "total_files": 1372,
+    "processed_files": 1362,
+    "skipped_files": 1358,
+    "extracted_tables": 4057,
+    "start_time": 

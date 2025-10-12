@@ -4,3 +4,5 @@ pillow
 paddleocr
 rapidocr-onnxruntime
 numpy
+opencv-python
+pandas
